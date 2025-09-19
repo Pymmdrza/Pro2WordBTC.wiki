@@ -1,8 +1,8 @@
 * official website :[Mmdrza.com](https://Mmdrza.com)
 ---
-* Telegram Channel : [mPython3](https://t.me/mpython3)
+* Telegram Channel : [crypto2ools](https://t.me/crypto2ools)
 ---
-* Telegram ID : [PyMmdrza](https://t.me/pymmdrza)
+* Telegram ID : [mr1mmdrza](https://t.me/mr1mmdrza)
 ---
-* Github Page : PyMmdrza.Github.io
+* Github Page : [Pymmdrza.Github.io](https://pymmdrza.github.io)
 ---
